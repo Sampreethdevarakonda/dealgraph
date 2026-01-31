@@ -19,10 +19,6 @@ Article Fetcher
         ↓
 Content Extractor
         ↓
-LLM Semantic Filter
-        ↓
-Entity Extractor
-        ↓
 Relationship Builder
         ↓
 Structured JSON Output
